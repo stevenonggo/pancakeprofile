@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, Helvetica, 'Times New Roman';
+    background-color: black;
+    margin: 0px;
+}
+
+.container {
+    background-color: white;
+    width: 80%;
+    margin: 0 auto;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.site-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.site-header img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-right: 25px;
+}
+.site-header h1 {
+    margin-bottom:0px;
+}
+
+.site-footer {
+    background-color: yellowgreen;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+

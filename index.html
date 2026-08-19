@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <link rel="stylesheet" href="style.css">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -9,51 +10,97 @@
 </head>
 
 <body>
-    <div>
+    <div class="container">
 
-        <h1>About Me</h1>
-        <p>I am an undergraduate student from Universitas Pelita Harapan majoring in Artificial Intelligence. My
-            research interest are Large-Language Models architecture. I enjoy developing optimized small models.</p>
-        <h2>Education</h2>
-        <ul>
-            <li>Undergraduate @ Universitas Pelita Harapan — Faculty of Artificial Intelligence Cohort 2025/2026</li>
-            <li>High School @ Universitas Pelita Harapan College Cohort 2022/2023</li>
-        </ul>
-        <h2>Skills</h2>
-        <ul>
-            <li>Valorant Radiant Professional Player</li>
-            <li>Language Models development using Pytorch & Numpy</li>
-            <li>Data Modeling using XGBoost & SKLearn</li>
-            <li>Distributed Data Parallel using Pytorch</li>
-        </ul>
-        <h2>Course Project</h2>
-        <ul>
-            <li>
-                <h3>PotatoGPT</h3>
-                <p>Its dataset is only repeated "potato" word. Trying to inference this model using other word than
-                    "potato" or its corresponding characters combination will return "&lt;||UNK||&gt;" token. Used to
-                    learn and analyze how vector move around sparse spaces with respect to its features.</p>
-            </li>
-            <li>
-                <h3>Bebekbohuat</h3>
-                <p>Bebekbohuat are developed to analyze and compare the efficiency of traditional FFN architecture and
-                    Mixture-of-Experts architecture on small language models. We trained 500 Million, 1 Billion, and 2
-                    Billion parameter models trained on filtered Fine-Web dataset. We found out that traditional FFN
-                    performed "better" on smaller language models, regardless of various MoE models we tried.</p>
-            </li>
-        </ul>
-        <h2>Contact</h2>
-        <ul>
-            <li>Student Email: <a href="mailto:01881250044@student.uph.edu">01881250044@student.uph.edu</a></li>
-            <li>Faculty of Artificial Intelligence — Universitas Pelita Harapan: <a
-                    href="https://www.uph.edu/id/program/artificial-intelligence/">Program Fakultas</a></li>
-        </ul>
-        <h3>For more Inquiries leave us your contact!</h3>
-        <form action="" method="POST">
-            <input type="email" placeholder="Enter your E-mail!" required>
-            <button type="submit">Post</button>
-        </form>
+        <header class="site-header">
+            <img src="photo.jpeg">
+            
+            <div>
+                <h1>Steven Yehuda Onggo Rahardjo</h1>
+                <p class="text-1">Artificial Intelligence Undergraduate @ Universitas Pelita Harapan</p>
+            </div>
+        </header>
+
+        <section id="about" class="container-about">
+            <h2>About me</h2>
+
+            <p>
+                I am an undergraduate student from Universitas Pelita Harapan majoring in Artificial Intelligence. My
+                research interest are Large-Language Models architecture. I enjoy developing language models.
+            </p>
+        </section>
+
+        <section id="education" class="container-education">
+            <h2>Education</h2>
+
+            <ul class="container-education-list">
+                <li>Undergraduate @ Universitas Pelita Harapan — Faculty of Artificial Intelligence, Cohort 2025/2026
+                </li>
+                <li>High School @ Universitas Pelita Harapan College, Cohort 2022/2023</li>
+            </ul>
+        </section>
+
+        <section id="skills" class="container-skills">
+            <h2>Skills</h2>
+
+            <ul class="container-skills-list">
+                <li>Valorant Radiant Professional Player</li>
+                <li>Language Models development using Pytorch & Numpy</li>
+                <li>Data Modeling using XGBoost & SKLearn</li>
+                <li>Distributed Data Parallel using Pytorch</li>
+            </ul>
+        </section>
+
+        <section id="projects" class="container-projects">
+            <h2>Course Projects</h2>
+            <ul class="container-projects-list">
+                <li>
+                    <article>
+                        <h3>PotatoGPT</h3>
+                        <p>Its dataset is only repeated "potato" word. Trying to inference this model using other word than
+                            "potato" or its corresponding characters combination will return "&lt;||UNK||&gt;" token. Used
+                            to
+                            learn and analyze how vector move around sparse spaces with respect to its features.</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <h3>Bebekbohuat</h3>
+                        <p>Bebekbohuat are developed to analyze and compare the efficiency of traditional FFN architecture
+                            and
+                            Mixture-of-Experts architecture on small language models. We trained 500 Million, 1 Billion, and
+                            2
+                            Billion parameter models trained on filtered Fine-Web dataset. We found out that traditional FFN
+                            performed "better" on smaller language models, regardless of various MoE models we tried.</p>
+                    </article>
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact" class="container-contact">
+            <h2>Personal Contact</h2>
+
+            <ul>
+                <li>Student Email: <a href="mailto:01881250044@student.uph.edu">01881250044@student.uph.edu</a></li>
+                <li>Faculty of Artificial Intelligence — Universitas Pelita Harapan: <a
+                        href="https://www.uph.edu/id/program/artificial-intelligence/" target="_blank">Program
+                        Fakultas</a></li>
+            </ul>
+
+        </section>
+
+        <section id="inquiries" class="container-inquiries">
+            <h2>Get to know us</h2>
+            <p>For more inquiries, leave us your contact!</p>
+            <form action="" method="POST">
+                <input type="email" placeholder="Enter your E-mail!" required name="email">
+                <button type="submit">Post</button>
+            </form>
+        </section>
     </div>
-</body>
+    <footer class="site-footer">
+        <p>&copy; 2026, Steven Yehuda Onggo Rahardjo</p>
+    </footer>
 
+</body>
 </html>
