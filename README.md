@@ -1,2 +1,3 @@
-This repository is created to fulfill WEB AND MOBILE APPLICATION DEV week 1 assignment. All the codes are 100% hand-written with no AI to help, nor brainstorm with ideas. Colors & UI are inspired from forum designs 10 years ago.
-Steven Yehuda Onggo Rahardjo - 01881250044
+This repository was created to fulfill the **Web and Mobile Application Development Week 1 assignment**. All code was **100% handwritten**, with no AI assistance, including for brainstorming or generating ideas. The colors and UI are inspired by forum designs from 10 years ago.
+
+**Steven Yehuda Onggo Rahardjo — 01881250044**
